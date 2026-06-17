@@ -5,7 +5,7 @@
 
 This project analyses 117,000 Google Play Store reviews across Tinder, Bumble and Hinge to investigate whether recent brand pivots exist in user consciousness or only in marketing materials.
 
-All three apps have made the same strategic move: away from casual dating, toward meaningful connection and long-term relationships. This analysis asks who users are actually believing — and what the machines will repeat.
+All three apps have made the same strategic move: away from casual dating, toward meaningful connection and long-term relationships. This analysis asks who users are actually believing and what the machines will repeat.
 
 ## Research Question
 
