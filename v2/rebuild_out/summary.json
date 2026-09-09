@@ -1,0 +1,32 @@
+{
+  "Tinder": {
+    "reviews": 41899,
+    "date_min": "2023-01-01 00:20:01+00:00",
+    "date_max": "2026-06-12 00:04:03+00:00",
+    "topics": 57,
+    "outlier_share": 0.325,
+    "mean_sentiment": -0.162,
+    "mean_star": 1.349,
+    "one_star_share": 0.824
+  },
+  "Bumble": {
+    "reviews": 28177,
+    "date_min": "2023-01-01 01:19:30+00:00",
+    "date_max": "2026-06-13 23:59:28+00:00",
+    "topics": 44,
+    "outlier_share": 0.313,
+    "mean_sentiment": -0.028,
+    "mean_star": 1.507,
+    "one_star_share": 0.749
+  },
+  "Hinge": {
+    "reviews": 16179,
+    "date_min": "2023-01-01 00:54:55+00:00",
+    "date_max": "2026-06-13 23:12:52+00:00",
+    "topics": 32,
+    "outlier_share": 0.369,
+    "mean_sentiment": -0.025,
+    "mean_star": 1.756,
+    "one_star_share": 0.678
+  }
+}
